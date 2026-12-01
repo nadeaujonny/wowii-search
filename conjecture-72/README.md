@@ -46,9 +46,9 @@ Two cliques of 7. Each clique is joined completely to its own pair of non-adjace
 
 1. `ce72.py` and `ce72b.py`: networkx only. They search vertex subsets by size for induced trees.
 2. An independent bitmask checker in Python, plus a C checker, cross-checked on all graphs up to 7 vertices (see `../search`).
-3. `CE72.lean`: plain Lean 4 (v4.33.1), no Mathlib. It proves tree ≤ 6, that a 6-vertex induced tree exists, that the eccentricity sum is 74, the 5-leaf star, and the final inequality. `tree_le_six` uses `native_decide`; the rest are kernel-checked. `#print axioms` shows no `sorry`.
-
-**Limitation:** `CE72.lean` uses its own bitmask definitions. Connecting it to the Mathlib `SimpleGraph` statement in Formal Conjectures is not done yet.
+3. **`CE72M.lean`: a Mathlib-checked certificate against the Formal Conjectures statement.** It proves `CE72.not_conjecture72`, which is exactly the negation of `conjecture72Statement` in `FormalConjectures/WrittenOnTheWallII/GraphConjecture72.lean`, using the repository's own definitions `largestInducedTreeSize`, `averageEccentricity` and `indepNeighborsCard`. No `sorry` and no `native_decide`: `#print axioms` lists only `propext`, `Classical.choice` and `Quot.sound`. Checked with Lean 4.33.1 and the Mathlib version pinned by Formal Conjectures (`lake env lean CE72M.lean` from a Formal Conjectures checkout, about 45 seconds).
+   - The method is adapted from Jonas J. Gebendorfer's certificate for the 31-vertex graph (Apache 2.0). An induced tree uses at most one vertex of each clique, so it projects onto a 9-vertex skeleton, where `decide` checks every subset. The eccentricity lower bounds come from two 1-Lipschitz distance potentials.
+4. `CE72.lean`: the earlier self-contained Lean 4 file with bitmask definitions (no Mathlib; `tree_le_six` uses `native_decide`). Superseded by `CE72M.lean`.
 
 ## How small can a counterexample be? 17 is the minimum
 

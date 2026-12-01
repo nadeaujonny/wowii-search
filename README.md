@@ -21,7 +21,7 @@ Notes:
 
 ## Contents
 
-- `conjecture-72/`: the counterexamples, two independent Python checkers, and a self-contained Lean 4 certificate.
+- `conjecture-72/`: the counterexamples, two independent Python checkers, and a Lean 4 + Mathlib certificate (`CE72M.lean`) that disproves the Formal Conjectures statement with the 17-vertex graph.
   - `conjecture-72/minimality/`: the proof that no counterexample has 16 or fewer vertices (`gen72.c`, reproduce recipe, counts, checksums).
 - `fonollosa-min-modulus/`: a side result outside WOWII. Fonollosa's minimum-modulus conjecture ([arXiv 2607.08366](https://arxiv.org/abs/2607.08366), Conjecture 1) checked exhaustively for n = 8, with uniqueness of the minimal sets for n ≤ 8.
 - `search/`: research code.
@@ -40,7 +40,7 @@ Build: `gcc -O2 -march=native -o wowii wowii.c` (same for the other C files; `sa
 
 ## How this was done
 
-The search code, the Lean file and the analysis were written with Claude (Anthropic), directed by Jonathan Nadeau. Every reported counterexample was confirmed by at least two independent programs and by Lean. Corrections are welcome: please open an issue.
+The search code, the Lean file and the analysis were written with Claude (Anthropic), directed by Jonathan Nadeau. Every reported counterexample was confirmed by at least two independent programs and by Lean; the conjecture 72 certificate is checked against Mathlib and the Formal Conjectures definitions. Corrections are welcome: please open an issue.
 
 ## License
 
