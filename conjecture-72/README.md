@@ -50,8 +50,10 @@ Two cliques of 7. Each clique is joined completely to its own pair of non-adjace
 
 **Limitation:** `CE72.lean` uses its own bitmask definitions. Connecting it to the Mathlib `SimpleGraph` statement in Formal Conjectures is not done yet.
 
-## How small can a counterexample be?
+## How small can a counterexample be? 17 is the minimum
 
-- No connected graph on 10 or fewer vertices is a counterexample. This was checked exhaustively.
-- Blowing up a vertex of maximum eccentricity into a clique of true twins leaves tree, maxl and every eccentricity unchanged, and raises the average eccentricity. Over every connected skeleton on 10 or fewer vertices, the smallest counterexample obtainable this way has 17 vertices.
-- A counterexample on 11–16 vertices whose twin-reduced skeleton has 11 or more vertices is **not** ruled out. So "17 is the minimum" is open.
+**Every connected graph on at most 16 vertices satisfies the conjecture**, so 17 is the smallest order of a counterexample. This is a computer-assisted proof; the argument, the code, the counts at each level and SHA-256 checksums are in [`minimality/`](minimality/).
+
+In short: a counterexample on n ≤ 16 vertices must satisfy 2·tree < 3·diam − 1 and 3(S + (16 − n)·diam) > 16(2·tree + 1), where S is the eccentricity sum. Both conditions survive deleting a well-chosen leaf of a breadth-first tree, so every candidate grows from the 5-vertex path inside that class. The class has 1,241,948 graphs at 16 vertices, and none of them is a counterexample.
+
+A second family fails from 18 vertices: K_x – a – {3 independent} – c – {3 independent} – b – K_y, consecutive layers completely joined, has tree 7, maxl 6, diameter 6 and fails exactly when x + y ≥ 9.
