@@ -38,6 +38,8 @@ For i ∈ I let a_i = |N(i)| ≥ d. Then md ≤ Σ a_i = Σ |D_x| ≤ k(d + 1). 
 
 Count pairs: Σ_{x<y} |D_x Δ D_y| = Σ_i a_i(k − a_i). Each term is at least d(k − d) ≥ dk/2, so the sum is at least m·dk/2. The sum is also at most C(k, 2)·d. So m ≤ k − 1, a contradiction. ∎
 
+**Lean proof.** The lemma is formally proved in Lean 4 + Mathlib, using the exact Formal Conjectures definitions of tree(G) and κ(G): [nadeaujonny/wowii-199-split-graphs](https://github.com/nadeaujonny/wowii-199-split-graphs). There is no `sorry`, and the proof uses only Lean's standard axioms. It also builds inside Formal Conjectures with `lake build --wfail`. It has been submitted to the [Palomar](https://palomar-registry.org/) registry.
+
 Brute-force check (`split199x.py`): every split graph with (k, m) = (3, 5), (3, 6), (4, 6), 40,146 graphs in all, violates the hypothesis.
 
 This rules out the simplest way to have no Hamiltonian path: too many independent vertices for the clique to separate. Non-traceable split graphs with m ≤ k + 1 are not covered.
