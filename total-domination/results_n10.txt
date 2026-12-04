@@ -1,0 +1,33 @@
+One-vertex extensions of all connected 9-vertex graphs (covers every connected 10-vertex graph; duplicates counted).
+232 gt>=(rad+ecc(B))/2                                  checks  23348106 tight  4228975 min slack   0.000 violations 0
+233 gt>=(2/3)(1+ecc(B))                                 checks  23348106 tight  4228975 min slack   0.000 violations 0
+235 gt>=(2/3)ecc(B)+cbip                                checks  23348106 tight     1326 min slack   0.000 violations 0
+247 regular: gt>=2p                                     checks       713 tight      240 min slack   0.000 violations 0
+252 C4-free: gt>=modemin                                checks      9574 tight       86 min slack   0.000 violations 0
+253 girth>=5: gt>=1+modemin                             checks      1484 tight      101 min slack   0.000 violations 0
+255 gt>=2|C|/maxN(e) [G]                                checks  23348106 tight  7842029 min slack   0.000 violations 0
+255 gt>=2|C|/maxN(e) [complement]                       checks  23348105 tight      357 min slack  -8.000 violations 7842223
+256 gt>=2|N(A)|/maxN(e) [G]                             checks  23348106 tight   773902 min slack   0.000 violations 0
+256 gt>=2|N(A)|/maxN(e) [complement]                    checks  23348105 tight   937117 min slack  -8.000 violations 837057
+267 girth>=5: gt>=ceil(distavg(A,V))                    checks      1484 tight        5 min slack   0.000 violations 0
+268 gt>=floor(1+distavg(C)) [pairs]                     checks  23348106 tight 15580764 min slack   0.000 violations 0
+268 gt>=floor(1+distavg(C)) [C,V]                       checks  23348106 tight        0 min slack   1.000 violations 0
+269 C4-free: gt>=ceil(1+distavg(C)) [pairs]             checks      9574 tight      446 min slack   0.000 violations 0
+269 C4-free: gt>=ceil(1+distavg(C)) [C,V]               checks      9574 tight      911 min slack   0.000 violations 0
+271 gt>=ceil(sqrt(2 distmax(M)))                        checks  23348106 tight  6252482 min slack   0.000 violations 0
+290 gt<=k*Delta                                         checks  23348106 tight      156 min slack   0.000 violations 0
+300 gt<=(n+freq lambda_min)/2                           checks  23348106 tight       40 min slack  -0.500 violations 2
+300 [eigenvalue reading, rejected]                      checks  23348106 tight        1 min slack  -0.500 violations 201
+302 gt<=min disteven+freq lambda_max                    checks  23348106 tight   250811 min slack  -1.000 violations 480
+(unused)                                                checks  23348106 tight 23348106 min slack   0.000 violations 0
+304 gt<=(freq lambda_max+maxN(e))/2 [G]                 checks  23348106 tight    35145 min slack  -3.000 violations 9215
+304 gt<=(freq lambda_max+maxN(e))/2 [complement]        checks  23348105 tight       61 min slack  -0.500 violations 93
+305 gt<=ceil(2/3 maxN(e)) [G]                           checks  23348106 tight    17661 min slack  -3.000 violations 2122
+305 gt<=ceil(2/3 maxN(e)) [complement]                  checks  23348105 tight      173 min slack   0.000 violations 0
+300 [lambda in complement] gt<=(n+freq)/2               checks  23348106 tight        1 min slack   0.000 violations 0
+302 [lambda in complement] gt<=min disteven+freq        checks  23348106 tight   270149 min slack   0.000 violations 0
+304 [lambda, N(e) in complement]                        checks  23348105 tight      116 min slack   0.000 violations 0
+281 [lambda in complement] gt<=matching+freq lambda_min checks  23348106 tight      231 min slack   0.000 violations 0
+241 trees: gt>=floor(comp<N[S]>+distavg(C)) [pairs]     checks       423 tight        9 min slack   0.000 violations 0
+241 trees: gt>=floor(comp<N[S]>+distavg(C)) [C,V]       checks       423 tight        0 min slack   1.000 violations 0
+242 trees: gt>=(comp<N[S]>+eccavg)/2                    checks       423 tight        0 min slack   0.100 violations 0

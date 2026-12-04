@@ -1,0 +1,33 @@
+graphs 261080
+232 gt>=(rad+ecc(B))/2                               active    261080  tight    46482  min slack   0.0000  VIOLATIONS 0
+233 gt>=(2/3)(1+ecc(B))                              active    261080  tight    46482  min slack   0.0000  VIOLATIONS 0
+235 gt>=(2/3)ecc(B)+cbip                             active    261080  tight       96  min slack   0.0000  VIOLATIONS 0
+247 regular: gt>=2p                                  active        22  tight        5  min slack   0.0000  VIOLATIONS 0
+252 C4-free: gt>=modemin                             active       740  tight       27  min slack   0.0000  VIOLATIONS 0
+253 girth>=5: gt>=1+modemin                          active       137  tight       15  min slack   0.0000  VIOLATIONS 0
+255 gt>=2|C|/maxN(e) [G]                             active    261080  tight    73107  min slack   0.0000  VIOLATIONS 0
+255 gt>=2|C|/maxN(e) [complement]                    active    261079  tight        8  min slack  -5.0000  VIOLATIONS 73117
+256 gt>=2|N(A)|/maxN(e) [G]                          active    261080  tight     4408  min slack   0.0000  VIOLATIONS 0
+256 gt>=2|N(A)|/maxN(e) [complement]                 active    261079  tight     4467  min slack  -7.0000  VIOLATIONS 5564
+267 girth>=5: gt>=ceil(distavg(A,V))                 active       137  tight        0  min slack   1.0000  VIOLATIONS 0
+268 gt>=floor(1+distavg(C)) [pairs]                  active    261080  tight   174614  min slack   0.0000  VIOLATIONS 0
+268 gt>=floor(1+distavg(C)) [C,V]                    active    261080  tight        0  min slack   1.0000  VIOLATIONS 0
+269 C4-free: gt>=ceil(1+distavg(C)) [pairs]          active       740  tight       67  min slack   0.0000  VIOLATIONS 0
+269 C4-free: gt>=ceil(1+distavg(C)) [C,V]            active       740  tight      158  min slack   0.0000  VIOLATIONS 0
+271 gt>=ceil(sqrt(2 distmax(M)))                     active    261080  tight    74494  min slack   0.0000  VIOLATIONS 0
+290 gt<=k*Delta                                      active    261080  tight       16  min slack   0.0000  VIOLATIONS 0
+300 gt<=(n+freq lambda_min)/2                        active    261080  tight        8  min slack   0.0000  VIOLATIONS 0
+300 [eigenvalue reading, rejected]                   active    261080  tight      108  min slack  -1.0000  VIOLATIONS 2
+302 gt<=min disteven+freq lambda_max                 active    261080  tight     6639  min slack  -1.0000  VIOLATIONS 15
+(unused)                                             active    261080  tight   261080  min slack   0.0000  VIOLATIONS 0
+304 gt<=(freq lambda_max+maxN(e))/2 [G]              active    261080  tight     2181  min slack  -3.0000  VIOLATIONS 510
+304 gt<=(freq lambda_max+maxN(e))/2 [complement]     active    261079  tight       50  min slack  -1.0000  VIOLATIONS 1
+305 gt<=ceil(2/3 maxN(e)) [G]                        active    261080  tight     1326  min slack  -2.0000  VIOLATIONS 113
+305 gt<=ceil(2/3 maxN(e)) [complement]               active    261079  tight       24  min slack   0.0000  VIOLATIONS 0
+300 [lambda in complement] gt<=(n+freq)/2            active    261080  tight        4  min slack   0.0000  VIOLATIONS 0
+302 [lambda in complement] gt<=min disteven+freq     active    261080  tight     5776  min slack   0.0000  VIOLATIONS 0
+304 [lambda, N(e) in complement]                     active    261079  tight       11  min slack   0.0000  VIOLATIONS 0
+281 [lambda in complement] gt<=matching+freq lambda_min active    261080  tight       27  min slack   0.0000  VIOLATIONS 0
+241 trees: gt>=floor(comp<N[S]>+distavg(C)) [pairs]  active        47  tight        1  min slack   0.0000  VIOLATIONS 0
+241 trees: gt>=floor(comp<N[S]>+distavg(C)) [C,V]    active        47  tight        0  min slack   1.0000  VIOLATIONS 0
+242 trees: gt>=(comp<N[S]>+eccavg)/2                 active        47  tight        0  min slack   0.1111  VIOLATIONS 0
